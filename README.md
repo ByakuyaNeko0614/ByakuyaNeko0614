@@ -18,7 +18,7 @@
   <a href="https://github.com/ByakuyaNeko0614/AtCoder"><img src="https://img.shields.io/badge/AtCoder-888888?style=flat" alt="AtCoder solutions" /></a>
 </p>
 
-## Tech stack
+## Tech used
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,dart,flutter,html,css,react,fastapi,git,github,vscode&perline=13" alt="C++, Python, JavaScript, TypeScript, Dart, Flutter, HTML, CSS, React, FastAPI, Git, GitHub, VS Code" />
