@@ -1,4 +1,8 @@
 <p align="center">
+  <sub><b>Competitive Programming · AI Development</b></sub>
+</p>
+
+<p align="center">
   <picture>
     <img width="49%" src="assets/github-stats.svg" alt="GitHub activity over the last year" />
   </picture>
@@ -9,10 +13,6 @@
   <picture>
     <img width="99%" src="assets/contribution-landscape.svg" alt="3D contribution calendar" />
   </picture>
-</p>
-
-<p align="center">
-  <sub>Algorithms · Competitive Programming · Artificial Intelligence</sub>
 </p>
 
 <p align="center">
