@@ -1,8 +1,4 @@
 <p align="center">
-  <sub><b>Competitive Programming · AI Development</b></sub>
-</p>
-
-<p align="center">
   <picture>
     <img width="49%" src="assets/github-stats.svg" alt="GitHub activity over the last year" />
   </picture>
@@ -15,7 +11,8 @@
   </picture>
 </p>
 
-<p align="center">
+## Competitive Programming
+<p align="left">
   <a href="https://codeforces.com/profile/ByakuyaNeko0614"><img src="https://img.shields.io/badge/Codeforces-888888?style=flat&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
   <a href="https://github.com/ByakuyaNeko0614/LeetCode"><img src="https://img.shields.io/badge/LeetCode-888888?style=flat&logo=leetcode&logoColor=white" alt="LeetCode solutions" /></a>
   <a href="https://github.com/ByakuyaNeko0614/AtCoder"><img src="https://img.shields.io/badge/AtCoder-888888?style=flat" alt="AtCoder solutions" /></a>
@@ -23,7 +20,7 @@
 
 ## Tech stack
 
-<p align="center">
+<p align="left">
   <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,dart,flutter,html,css,react,fastapi,git,github,vscode&perline=13" alt="C++, Python, JavaScript, TypeScript, Dart, Flutter, HTML, CSS, React, FastAPI, Git, GitHub, VS Code" />
 </p>
 
