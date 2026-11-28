@@ -8,7 +8,7 @@ def api(path,token,body=None):
     with urllib.request.urlopen(urllib.request.Request("https://api.github.com"+path,data=json.dumps(body).encode() if body is not None else None,headers=h),timeout=40) as r: return json.load(r)
 def t(x,y,s,size=13,color="#777777",weight="400",anchor="start"):
     cls=' class="muted"' if color=="#777777" else (' class="primary"' if color=="#555555" else "")
-    return f'<text{cls} x="{x}" y="{y}" font-family="Segoe UI,Verdana,sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}" fill="{color}">{html.escape(str(s))}</text>'
+    return f'<text{cls} x="{x}" y="{y}" font-family="Comic Sans MS, Comic Sans, Chalkboard SE, cursive, sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}" fill="{color}">{html.escape(str(s))}</text>'
 def svg(h,b,w=860):
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}"><style>@media(prefers-color-scheme:dark){{.muted{{fill:#a3a3a3}}.primary{{fill:#d0d0d0}}}}</style><rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="5" fill="#888888" fill-opacity=".067" stroke="#888888" stroke-opacity=".2"/>{b}</svg>'
 def main():
@@ -96,7 +96,7 @@ def main():
         b+=t(x+15,y,short,12,"#555555","500")+t(x+175,y,f"{100*n/total:.1f}%",11,anchor="end")
     if not total: b+=t(24,94,"No language data available.")
     b+=t(24,188,("Public + authorized private" if lt else "Public repositories")+" · by source bytes",10)
-    for name,content in [("activity",activity),("contributions",landscape),("languages",svg(205,b,420))]:
+    for name,content in [("github-stats",activity),("contribution-landscape",landscape),("top-languages",svg(205,b,420))]:
         (P/(name+".svg")).write_text(content,encoding="utf-8")
 if __name__=="__main__":
     try: main()

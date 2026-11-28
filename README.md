@@ -1,13 +1,13 @@
 <p align="center">
   <picture>
-    <img width="49%" src="assets/activity.svg" alt="GitHub activity over the last year" />
+    <img width="49%" src="assets/github-stats.svg" alt="GitHub activity over the last year" />
   </picture>
   <picture>
-    <img width="49%" src="assets/languages.svg" alt="Most used languages" />
+    <img width="49%" src="assets/top-languages.svg" alt="Most used languages" />
   </picture>
   <br />
   <picture>
-    <img width="99%" src="assets/contributions.svg" alt="3D contribution calendar" />
+    <img width="99%" src="assets/contribution-landscape.svg" alt="3D contribution calendar" />
   </picture>
 </p>
 
